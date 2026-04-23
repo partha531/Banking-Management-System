@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "ATM-Simulator-System\\ATM-Simulator-System\\src"
+    ],
+    "java.project.referencedLibraries": [
+        "ATM-Simulator-System\\ATM-Simulator-System\\lib\\mysql-connector-java-8.0.28.jar",
+        "ATM-Simulator-System\\ATM-Simulator-System\\lib\\jcalendar-tz-1.3.3-4.jar"
+    ]
+}
